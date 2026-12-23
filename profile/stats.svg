@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ganesh Chaudhary&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 42, Total Commits  : 562, Total PRs: 177, Total Issues: 101, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 42, Total Commits  : 562, Total PRs: 179, Total Issues: 101, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 92.89856376696206;
+        stroke-dashoffset: 92.75085290018461;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >177</text>
+      >179</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
